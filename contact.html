@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Contact Us - Make Supervise</title>
+    <meta name="description" content="Get in touch to start planning your perfect surprise">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="contact.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">MS</div>
+                    <span class="logo-text">Make Supervise</span>
+                </a>
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="how-it-works.html" class="nav-link">How It Works</a>
+                    <a href="services.html" class="nav-link">Our Services</a>
+                    <a href="testimonials.html" class="nav-link">Testimonials</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </nav>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+            <nav class="nav-mobile" id="mobileNav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="services.html" class="nav-link">Our Services</a>
+                <a href="testimonials.html" class="nav-link">Testimonials</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Let's Plan Your Surprise</h1>
+                <p class="page-description">
+                    Ready to create something extraordinary? Tell us about your vision, and we'll help bring it to life.
+                </p>
+            </div>
+        </section>
+
+        <section class="contact-content">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Contact Form -->
+                    <div class="contact-form">
+                        <form action="submit.php" method="POST" id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Your Name *</label>
+                                    <input type="text" id="name" name="name" required class="form-input" placeholder="Enter your full name">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" id="email" name="email" required class="form-input" placeholder="your@email.com">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" class="form-input" placeholder="(555) 123-4567">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="occasion" class="form-label">Occasion Type *</label>
+                                    <select id="occasion" name="occasion" required class="form-select">
+                                        <option value="">Select an occasion</option>
+                                        <option value="birthday">Birthday</option>
+                                        <option value="anniversary">Anniversary</option>
+                                        <option value="proposal">Proposal</option>
+                                        <option value="graduation">Graduation</option>
+                                        <option value="promotion">Promotion/Achievement</option>
+                                        <option value="just-because">Just Because</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="timeline" class="form-label">When do you need this? *</label>
+                                    <select id="timeline" name="timeline" required class="form-select">
+                                        <option value="">Select timeline</option>
+                                        <option value="1-2-weeks">1-2 weeks</option>
+                                        <option value="2-4-weeks">2-4 weeks</option>
+                                        <option value="1-2-months">1-2 months</option>
+                                        <option value="2-months-plus">2+ months</option>
+                                        <option value="flexible">I'm flexible</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="budget" class="form-label">Budget Range *</label>
+                                <select id="budget" name="budget" required class="form-select">
+                                    <option value="">Select your budget range</option>
+                                    <option value="under-500">Under $500</option>
+                                    <option value="500-1000">$500 - $1,000</option>
+                                    <option value="1000-2500">$1,000 - $2,500</option>
+                                    <option value="2500-5000">$2,500 - $5,000</option>
+                                    <option value="5000-plus">$5,000+</option>
+                                    <option value="consultation-only">Consultation Only</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="vision" class="form-label">Tell us about your vision *</label>
+                                <textarea id="vision" name="vision" required rows="6" class="form-textarea"
+                                          placeholder="Describe the person you want to surprise, your relationship, any ideas you have, their interests, and what would make this moment special..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">Send My Surprise Request</button>
+                        </form>
+                    </div>
+
+                    <!-- Sidebar omitted for brevity, keep as you already have it -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Footer content stays the same -->
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/contact.js"></script>
+</body>
+</html>

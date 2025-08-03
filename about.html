@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Make Supervise</title>
+    <meta name="description" content="Learn about our team and values">
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="about.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">MS</div>
+                    <span class="logo-text">Make Supervise</span>
+                </a>
+                
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="how-it-works.html" class="nav-link">How It Works</a>
+                    <a href="services.html" class="nav-link">Our Services</a>
+                    <a href="testimonials.html" class="nav-link">Testimonials</a>
+                    <a href="about.html" class="nav-link active">About Us</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+                
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+            
+            <nav class="nav-mobile" id="mobileNav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="how-it-works.html" class="nav-link">How It Works</a>
+                <a href="services.html" class="nav-link">Our Services</a>
+                <a href="testimonials.html" class="nav-link">Testimonials</a>
+                <a href="about.html" class="nav-link active">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Header Section -->
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">About Us</h1>
+                <p class="page-description">
+                    We're a team of creative professionals who believe that love deserves to be celebrated 
+                    in extraordinary ways. Founded on the principle that every surprise should be as unique 
+                    as the relationship it celebrates.
+                </p>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section class="story">
+            <div class="container">
+                <div class="story-content">
+                    <div class="story-text">
+                        <h2 class="story-title">Our Story</h2>
+                        <div class="story-paragraphs">
+                            <p>
+                                Make Supervise was born from a simple observation: planning the perfect surprise 
+                                shouldn't be stressful. Our founder, Emily, noticed that people often had 
+                                amazing ideas but struggled with execution, or worse, let great moments pass 
+                                by because planning felt overwhelming.
+                            </p>
+                            <p>
+                                After successfully planning countless surprises for friends and family, Emily 
+                                realized there was a need for professional, trustworthy surprise planning 
+                                services. She assembled a team of creative professionals who share her passion 
+                                for creating magical moments.
+                            </p>
+                            <p>
+                                Today, we've helped hundreds of people transform their ideas into unforgettable 
+                                experiences. From intimate gestures to grand celebrations, we handle every detail 
+                                so you can focus on what matters most – the joy on your loved one's face.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="story-visual">
+                        <div class="story-image">
+                            <div class="story-icon">✨</div>
+                            <p>Creating Magic Since 2020</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Values</h2>
+                    <p class="section-description">
+                        These principles guide everything we do, from the initial consultation 
+                        to the final moment of surprise.
+                    </p>
+                </div>
+
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🛡️</div>
+                        <h3 class="value-title">Responsibility</h3>
+                        <p class="value-description">
+                            We understand the weight of trust you place in us. Every surprise is planned with care, respect, and consideration for all involved.
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">🤐</div>
+                        <h3 class="value-title">Confidentiality</h3>
+                        <p class="value-description">
+                            Your surprise stays secret until the perfect moment. We maintain strict confidentiality and discrete communication throughout the process.
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">🎨</div>
+                        <h3 class="value-title">Creativity</h3>
+                        <p class="value-description">
+                            Every person is unique, and so should their surprise be. We pride ourselves on creating one-of-a-kind experiences tailored to your loved one.
+                        </p>
+                    </div>
+
+                    <div class="value-card">
+                        <div class="value-icon">❤️</div>
+                        <h3 class="value-title">Customer Care</h3>
+                        <p class="value-description">
+                            Your peace of mind is our priority. We're here to support you every step of the way, from initial idea to final execution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section class="team">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Meet Our Team</h2>
+                    <p class="section-description">
+                        A passionate group of creative professionals dedicated to making your 
+                        surprise dreams come true.
+                    </p>
+                </div>
+
+                <div class="team-grid">
+                    <div class="team-card">
+                        <div class="team-avatar">👩‍💼</div>
+                        <h3 class="team-name">Emily Chen</h3>
+                        <p class="team-role">Founder & Creative Director</p>
+                        <p class="team-bio">
+                            After planning over 200 surprises for friends and family, Emily turned her passion into Make Supervise. She believes every relationship deserves to be celebrated.
+                        </p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-avatar">👨‍💼</div>
+                        <h3 class="team-name">Marcus Johnson</h3>
+                        <p class="team-role">Event Coordinator</p>
+                        <p class="team-bio">
+                            With 8 years in event planning, Marcus ensures every logistical detail is perfect. He's coordinated everything from intimate dinners to grand gestures.
+                        </p>
+                    </div>
+
+                    <div class="team-card">
+                        <div class="team-avatar">👩‍🎨</div>
+                        <h3 class="team-name">Sofia Martinez</h3>
+                        <p class="team-role">Creative Specialist</p>
+                        <p class="team-bio">
+                            Sofia brings fresh, innovative ideas to every project. Her background in theater and design helps create truly memorable experiences.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section -->
+        <section class="mission">
+            <div class="container">
+                <div class="mission-card">
+                    <h2 class="mission-title">Our Mission</h2>
+                    <div class="mission-content">
+                        <p>
+                            To make love more celebrated, relationships stronger, and special moments more magical. 
+                            We believe that every person deserves to feel cherished, and every relationship 
+                            deserves to be honored with thoughtful gestures.
+                        </p>
+                        <p>
+                            Through our professional surprise planning services, we remove the stress and 
+                            complexity from celebrating the people you love, allowing you to focus on what 
+                            truly matters – creating lasting memories together.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to Work With Us?</h2>
+                    <p class="cta-description">
+                        Let's bring your surprise vision to life. We're here to help every step of the way.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary">Start Your Surprise Journey</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">MS</div>
+                        <span class="logo-text">Make Supervise</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Creating magical moments through thoughtful surprise planning. 
+                        Your joy is our mission.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <a href="how-it-works.html" class="footer-link">How It Works</a>
+                    <a href="services.html" class="footer-link">Our Services</a>
+                    <a href="testimonials.html" class="footer-link">Testimonials</a>
+                    <a href="about.html" class="footer-link">About Us</a>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">Get in Touch</h3>
+                    <p>Ready to plan something special?</p>
+                    <a href="contact.html" class="btn btn-primary btn-sm">Contact Us</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Make Supervise. All rights reserved.</p>
+                <div class="footer-legal">
+                    <span>Privacy Policy</span>
+                    <span>Terms of Service</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
